@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="980" viewBox="0 0 1440 980" font-family="Inter, Segoe UI, Arial, sans-serif">
+<defs><linearGradient id="top" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#123a7a"/><stop offset="1" stop-color="#1d5fd1"/></linearGradient></defs>
+<rect x="0" y="0" width="1440" height="980" rx="0" fill="#f6f8fb" stroke="none" stroke-width="1" />
+<rect x="0" y="0" width="1440" height="52" rx="0" fill="#e9eef5" stroke="none" stroke-width="1" />
+<circle cx="34" cy="26" r="8" fill="#ff5f57"/>
+<circle cx="60" cy="26" r="8" fill="#febc2e"/>
+<circle cx="86" cy="26" r="8" fill="#28c840"/>
+<rect x="130" y="12" width="900" height="28" rx="8" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="150" y="31" font-size="13" fill="#5b6b82" font-weight="400" text-anchor="start">🔒  career-application-tracker  —  Dashboard</text>
+<rect x="0" y="52" width="1440" height="118" fill="url(#top)"/>
+<text x="180" y="108" font-size="34" fill="#fff" font-weight="800" text-anchor="start">Career Application Tracker</text>
+<text x="180" y="140" font-size="17" fill="#dbeafe" font-weight="400" text-anchor="start">Applications, deadlines, tests, merit lists and results — in one place.</text>
+<rect x="180" y="196" width="204" height="92" rx="14" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="200" y="240" font-size="32" fill="#17233b" font-weight="800" text-anchor="start">5</text>
+<text x="200" y="268" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">Total</text>
+<rect x="400" y="196" width="204" height="92" rx="14" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="420" y="240" font-size="32" fill="#17233b" font-weight="800" text-anchor="start">1</text>
+<text x="420" y="268" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">To Apply</text>
+<rect x="620" y="196" width="204" height="92" rx="14" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="640" y="240" font-size="32" fill="#17233b" font-weight="800" text-anchor="start">1</text>
+<text x="640" y="268" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">Applied</text>
+<rect x="840" y="196" width="204" height="92" rx="14" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="860" y="240" font-size="32" fill="#17233b" font-weight="800" text-anchor="start">2</text>
+<text x="860" y="268" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">Tests / Results</text>
+<rect x="1060" y="196" width="204" height="92" rx="14" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="1080" y="240" font-size="32" fill="#17233b" font-weight="800" text-anchor="start">0</text>
+<text x="1080" y="268" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">Selected</text>
+<text x="180" y="332" font-size="24" fill="#17233b" font-weight="800" text-anchor="start">Deadline Alerts</text>
+<rect x="180" y="350" width="1080" height="104" rx="14" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<rect x="180" y="350" width="6" height="104" rx="3" fill="#c0392b" stroke="none" stroke-width="1" />
+<text x="212" y="390" font-size="20" fill="#17233b" font-weight="800" text-anchor="start">Assistant Director (IT)</text>
+<text x="212" y="418" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">Example Public Service Commission</text>
+<text x="1230" y="390" font-size="18" fill="#c0392b" font-weight="800" text-anchor="end">Closes in 3 day(s)</text>
+<text x="1230" y="418" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="end">21 Dec 2026</text>
+<rect x="180" y="492" width="520" height="48" rx="10" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="200" y="522" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">Search post or organization...</text>
+<rect x="716" y="492" width="240" height="48" rx="10" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="736" y="522" font-size="15" fill="#17233b" font-weight="400" text-anchor="start">All organizations  ▾</text>
+<rect x="972" y="492" width="180" height="48" rx="10" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="992" y="522" font-size="15" fill="#17233b" font-weight="400" text-anchor="start">All statuses  ▾</text>
+<rect x="1168" y="492" width="92" height="48" rx="10" fill="#1d5fd1" stroke="none" stroke-width="1" />
+<text x="1214" y="522" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">+ Add</text>
+<text x="180" y="592" font-size="24" fill="#17233b" font-weight="800" text-anchor="start">Applications</text>
+<rect x="180" y="612" width="1080" height="150" rx="14" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="212" y="652" font-size="21" fill="#17233b" font-weight="800" text-anchor="start">Assistant Director (IT)</text>
+<text x="212" y="680" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">Example Public Service Commission  ·  Deadline: 21 Dec 2026 (3 days left)</text>
+<rect x="212" y="696" width="75.6" height="26" rx="13" fill="#c0392b" stroke="none" stroke-width="1" /><text x="249.8" y="714" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">To Apply</text>
+<rect x="295.6" y="696" width="90.0" height="26" rx="13" fill="#12805c" stroke="none" stroke-width="1" /><text x="340.6" y="714" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">Strong fit</text>
+<text x="399.6" y="714" font-size="15" fill="#12805c" font-weight="700" text-anchor="start">⚠ Missing: Attested documents</text>
+<text x="880" y="652" font-size="15" fill="#17233b" font-weight="800" text-anchor="start">Documents</text>
+<rect x="880" y="661" width="15" height="15" rx="4" fill="#1d5fd1" stroke="#1d5fd1" stroke-width="1" />
+<text x="887.5" y="673" font-size="11" fill="#fff" font-weight="800" text-anchor="middle">✓</text>
+<text x="904" y="674" font-size="14" fill="#17233b" font-weight="400" text-anchor="start">CNIC copy</text>
+<rect x="880" y="683" width="15" height="15" rx="4" fill="#1d5fd1" stroke="#1d5fd1" stroke-width="1" />
+<text x="887.5" y="695" font-size="11" fill="#fff" font-weight="800" text-anchor="middle">✓</text>
+<text x="904" y="696" font-size="14" fill="#17233b" font-weight="400" text-anchor="start">Degree</text>
+<rect x="880" y="705" width="15" height="15" rx="4" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="904" y="718" font-size="14" fill="#17233b" font-weight="400" text-anchor="start">Transcript</text>
+<rect x="880" y="727" width="15" height="15" rx="4" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="904" y="740" font-size="14" fill="#17233b" font-weight="400" text-anchor="start">Domicile</text>
+<rect x="180" y="782" width="1080" height="150" rx="14" fill="#fff" stroke="#dbe3ee" stroke-width="1" />
+<text x="212" y="822" font-size="21" fill="#17233b" font-weight="800" text-anchor="start">Computer Operator</text>
+<text x="212" y="850" font-size="15" fill="#5b6b82" font-weight="400" text-anchor="start">Example Testing Agency  ·  Deadline: 28 Nov 2026</text>
+<rect x="212" y="866" width="68.4" height="26" rx="13" fill="#1d5fd1" stroke="none" stroke-width="1" /><text x="246.2" y="884" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">Applied</text>
+<rect x="288.4" y="866" width="90.0" height="26" rx="13" fill="#12805c" stroke="none" stroke-width="1" /><text x="333.4" y="884" font-size="12.5" fill="#fff" font-weight="700" text-anchor="middle">Strong fit</text>
+<text x="392.4" y="884" font-size="15" fill="#12805c" font-weight="700" text-anchor="start">✓ Fee paid   ✓ Verified</text>
+<text x="880" y="822" font-size="15" fill="#17233b" font-weight="800" text-anchor="start">Documents</text>
+<rect x="880" y="831" width="15" height="15" rx="4" fill="#1d5fd1" stroke="#1d5fd1" stroke-width="1" />
+<text x="887.5" y="843" font-size="11" fill="#fff" font-weight="800" text-anchor="middle">✓</text>
+<text x="904" y="844" font-size="14" fill="#17233b" font-weight="400" text-anchor="start">CNIC copy</text>
+<rect x="880" y="853" width="15" height="15" rx="4" fill="#1d5fd1" stroke="#1d5fd1" stroke-width="1" />
+<text x="887.5" y="865" font-size="11" fill="#fff" font-weight="800" text-anchor="middle">✓</text>
+<text x="904" y="866" font-size="14" fill="#17233b" font-weight="400" text-anchor="start">Degree</text>
+<rect x="880" y="875" width="15" height="15" rx="4" fill="#1d5fd1" stroke="#1d5fd1" stroke-width="1" />
+<text x="887.5" y="887" font-size="11" fill="#fff" font-weight="800" text-anchor="middle">✓</text>
+<text x="904" y="888" font-size="14" fill="#17233b" font-weight="400" text-anchor="start">Photo</text>
+</svg>
