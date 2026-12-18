@@ -44,3 +44,32 @@ function fillFilters(){
   $("statusFilter").innerHTML='<option value="">All statuses</option>'+statuses.map(s=>`<option>${s}</option>`).join("");
 }
 ["search","orgFilter","statusFilter"].forEach(id=>$(id).addEventListener("input",render));
+
+// Add / edit form
+let editingId=null;
+function openForm(a={}){
+  editingId=a.id||null;
+  $("appForm").innerHTML=`<h3>${editingId?"Edit":"Add"} application</h3>
+  <label>Post title<input name="title" required value="${a.title||""}"></label>
+  <label>Organization<input name="organization" required value="${a.organization||""}"></label>
+  <label>Status<select name="status">${["To Apply","Applied","Test Scheduled","Result Awaited","Selected","Closed"].map(s=>`<option ${s===a.status?"selected":""}>${s}</option>`).join("")}</select></label>
+  <label>Fit<select name="fit">${["Strong","Medium","Weak"].map(s=>`<option ${s===a.fit?"selected":""}>${s}</option>`).join("")}</select></label>
+  <label>Deadline<input type="date" name="deadline" required value="${a.deadline||""}"></label>
+  <label>Merit position<input name="meritPosition" value="${a.meritPosition||""}" placeholder="e.g. 12 overall, 3 in zone"></label>
+  <label>Missing information<input name="missing" value="${a.missing||""}"></label>
+  <label>Documents (comma separated)<input name="documents" value="${(a.documents||[]).join(", ")}"></label>
+  <label><input type="checkbox" name="feePaid" ${a.feePaid?"checked":""}> Fee paid</label>
+  <label><input type="checkbox" name="feeVerified" ${a.feeVerified?"checked":""}> Fee verified on portal</label>
+  <p><button value="save">Save</button> <button type="button" onclick="document.getElementById('formDialog').close()">Cancel</button></p>`;
+  $("formDialog").showModal();
+}
+$("addBtn").addEventListener("click",()=>openForm());
+$("appForm").addEventListener("submit",e=>{
+  const f=new FormData(e.target);
+  const data={title:f.get("title"),organization:f.get("organization"),status:f.get("status"),fit:f.get("fit"),deadline:f.get("deadline"),
+    meritPosition:f.get("meritPosition"),missing:f.get("missing"),feePaid:!!f.get("feePaid"),feeVerified:!!f.get("feeVerified"),
+    documents:String(f.get("documents")||"").split(",").map(s=>s.trim()).filter(Boolean)};
+  if(editingId){const a=apps.find(x=>x.id===editingId);Object.assign(a,data);}
+  else apps.push({id:Date.now(),checked:[],...data});
+  fillFilters();render();
+});
