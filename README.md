@@ -4,6 +4,14 @@ A clean, lightweight dashboard to track job applications, deadlines, tests, meri
 
 Applying for many posts at once is easy to lose track of: different portals, different deadlines, fee slips, roll numbers, test dates and merit lists. This tracker keeps every application in one place so nothing is missed.
 
+## Screenshots
+
+![Dashboard — stats, deadline alerts and applications](docs/screenshots/dashboard.svg)
+
+![Deadline alerts and application cards with documents checklist](docs/screenshots/deadline-alerts.svg)
+
+![Add application form](docs/screenshots/add-application.svg)
+
 ## Features
 
 - **Deadline alerts** — posts still "To Apply" that close within 7 days are highlighted at the top, nearest first.
@@ -48,6 +56,8 @@ career-application-tracker/
 ├── js/
 │   ├── data.js     # Sample/demo applications
 │   └── app.js      # Rendering, alerts, filters, form, checklist, archive
+├── docs/
+│   └── screenshots/  # Desktop screenshots used in this README
 └── README.md
 ```
 
