@@ -35,3 +35,12 @@ function render(){
   $("archive").innerHTML = sorted(apps.filter(a=>a.status==="Closed"&&match(a))).map(card).join("") || '<p class="muted">Nothing archived.</p>';
   save();
 }
+
+// Search and filters
+function fillFilters(){
+  const orgs=[...new Set(apps.map(a=>a.organization))].sort();
+  $("orgFilter").innerHTML='<option value="">All organizations</option>'+orgs.map(o=>`<option>${o}</option>`).join("");
+  const statuses=["To Apply","Applied","Test Scheduled","Result Awaited","Selected","Closed"];
+  $("statusFilter").innerHTML='<option value="">All statuses</option>'+statuses.map(s=>`<option>${s}</option>`).join("");
+}
+["search","orgFilter","statusFilter"].forEach(id=>$(id).addEventListener("input",render));
