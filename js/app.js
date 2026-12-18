@@ -73,3 +73,20 @@ $("appForm").addEventListener("submit",e=>{
   else apps.push({id:Date.now(),checked:[],...data});
   fillFilters();render();
 });
+
+// Card actions: documents checklist, edit, delete
+document.addEventListener("change",e=>{
+  if(!e.target.dataset.doc) return;
+  const [id,i]=e.target.dataset.doc.split(":").map(Number);
+  const a=apps.find(x=>x.id===id); a.checked=a.checked||[];
+  a.checked = e.target.checked ? [...new Set([...a.checked,i])] : a.checked.filter(x=>x!==i);
+  save();
+});
+document.addEventListener("click",e=>{
+  if(e.target.dataset.edit) openForm(apps.find(a=>a.id==e.target.dataset.edit));
+  if(e.target.dataset.del && confirm("Delete this application?")){apps=apps.filter(a=>a.id!=e.target.dataset.del);fillFilters();render();}
+});
+
+// Init: closed applications stay collapsed in the archive section
+fillFilters();
+render();
