@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Career Application Tracker</title>
+<meta name="description" content="Track job applications, deadlines, tests, merit lists and results in one clean dashboard.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="topbar"><div class="wrap"><h1>Career Application Tracker</h1><p>Applications, deadlines, tests, merit lists and results — in one place.</p></div></header>
+<main class="wrap">
+  <section id="stats" class="stats" aria-label="Summary"></section>
+  <section aria-label="Deadline alerts"><h2>Deadline Alerts</h2><div id="alerts" class="alerts"></div></section>
+  <section class="toolbar" aria-label="Search and filters">
+    <input id="search" type="search" placeholder="Search post or organization...">
+    <select id="orgFilter"><option value="">All organizations</option></select>
+    <select id="statusFilter"><option value="">All statuses</option></select>
+    <button id="addBtn" type="button">+ Add application</button>
+  </section>
+  <section aria-label="Applications"><h2>Applications</h2><div id="list"></div></section>
+  <details id="archiveBox"><summary>Archived / closed</summary><div id="archive"></div></details>
+</main>
+<dialog id="formDialog"><form id="appForm" method="dialog"></form></dialog>
+<footer class="wrap muted">Built by Sabih Ullah. Demo data only — your entries stay in your browser.</footer>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
